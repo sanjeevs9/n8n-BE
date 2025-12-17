@@ -1,0 +1,25 @@
+{
+  "name": "n8n-be",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon --watch 'src/**/*.ts' --ignore 'src/**/*.spec.ts' --exec 'tsx' src/index.ts"
+  },
+  "dependencies": {
+    "@prisma/client": "6.19",
+    "@types/express": "^5.0.6",
+    "express": "^5.2.1",
+    "zod": "^4.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "dotenv": "^17.2.3",
+    "prisma": "6.19",
+    "tsx": "^4.21.0"
+  }
+}
